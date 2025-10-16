@@ -4,7 +4,7 @@ const menu=[
         titulo:'jogo-1',
         categoria:'gamer',
         preco:'R$200',
-        img:"/src/assets/img.jpg",
+        img:"/src/assets/img1.jpg",
         descricao:'jogo insano'
     },
     {
@@ -12,7 +12,7 @@ const menu=[
         titulo:'jogo-2',
         categoria:'ação',
         preco:'R$100',
-        img:"/src/assets/img.jpg",
+        img:"/src/assets/img2.jpg",
         descricao:'jogo insano 2'
     },
     {
@@ -20,7 +20,7 @@ const menu=[
         titulo:'jogo-3',
         categoria:'rpg',
         preco:'R$70',
-        img:"/src/assets/img.jpg",
+        img:"/src/assets/img3.jpg",
         descricao:'jogo insano 3'
     },
     {
