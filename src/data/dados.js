@@ -3,7 +3,7 @@ const menu=[
         id:1,
         titulo:'jogo-1',
         categoria:'gamer',
-        preco:'R$200',
+        preco:200.00,
         img:"/src/assets/img1.jpg",
         descricao:'jogo insano'
     },
@@ -11,7 +11,7 @@ const menu=[
         id:2,
         titulo:'jogo-2',
         categoria:'ação',
-        preco:'R$100',
+        preco:100.00,
         img:"/src/assets/img2.jpg",
         descricao:'jogo insano 2'
     },
@@ -19,7 +19,7 @@ const menu=[
         id:3,
         titulo:'jogo-3',
         categoria:'rpg',
-        preco:'R$70',
+        preco:70.00,
         img:"/src/assets/img3.jpg",
         descricao:'jogo insano 3'
     },
@@ -27,7 +27,7 @@ const menu=[
         id:4,
         titulo:'jogo-4',
         categoria:'aventura',
-        preco:'R$300',
+        preco:300.00,
         img:"/src/assets/img.jpg",
         descricao:'jogo insano 4'
     },
@@ -35,7 +35,7 @@ const menu=[
         id:5,
         titulo:'jogo-5',
         categoria:'acao',
-        preco:'R$80',
+        preco:80.00,
         img:"/src/assets/img.jpg",
         descricao:'jogo insano 5'
     },
@@ -43,7 +43,7 @@ const menu=[
         id:6,
         titulo:'jogo-6',
         categoria:'aventura',
-        preco:'R$100',
+        preco:150.00,
         img:"/src/assets/img.jpg",
         descricao:'jogo insano de aventura'
     },
